@@ -1,0 +1,110 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+header {
+  padding: 20px;
+  background: rgba(0,0,0,0.4);
+  font-size: 28px;
+  font-weight: bold;
+}
+.upi {
+  margin: 15px;
+  font-size: 18px;
+  background: #ff6f61;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+.buttons button {
+  display: block;
+  margin: 10px auto;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 200px;
+  color: #fff;
+}
+.gpay {background:#4285F4;}
+.paytm {background:#00b9f1;}
+.phonepe {background:#5f259f;}
+.qr {background:#34a853;}
+.buttons button:hover {opacity:0.85;}
+.withdrawals {
+  margin: 20px auto;
+  padding: 15px;
+  width: 80%;
+  background: rgba(255,255,255,0.15);
+  border-radius: 8px;
+  font-size: 16px;
+  min-height: 40px;
+}
+.refund {
+  margin: 30px auto;
+  width: 80%;
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 10px;
+}
+.refund input, .refund textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: none;
+}
+.refund button {
+  background: #ff9800;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#refundResult {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ffeb3b;
+}
+.getapp {
+  margin: 30px;
+}
+.getapp button {
+  background: #ff1744;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#popup {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+.popup-content {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+.popup-content button {
+  margin-top: 15px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #ff1744;
+  color: #fff;
+  cursor: pointer;
+}

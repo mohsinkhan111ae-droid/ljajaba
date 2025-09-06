@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Selling - Quick Pay</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>✨ Data Selling — Quick Pay ✨</header>
+
+  <div class="upi">
+    My UPI ID: <strong>6006099281@mbk</strong><br>
+    <small>All UPI Apps Supported ✅</small>
+  </div>
+
+  <div class="buttons">
+    <button class="gpay">Pay with GPay</button>
+    <button class="paytm">Pay with Paytm</button>
+    <button class="phonepe">Pay with PhonePe</button>
+    <button class="qr">Scan QR</button>
+  </div>
+
+  <div class="withdrawals" id="withdrawalBox">Loading withdrawals...</div>
+
+  <div class="refund">
+    <h3>Refund Request</h3>
+    <input id="utr" type="text" placeholder="Enter UTR Number" required>
+    <textarea id="reason" placeholder="Reason for refund"></textarea>
+    <button onclick="submitRefund()">Submit Refund Request</button>
+    <div id="refundResult"></div>
+  </div>
+
+  <div class="getapp">
+    <button onclick="showPopup()">Get App</button>
+  </div>
+
+  <div id="popup">
+    <div class="popup-content">
+      ⚠️ Payment Not Received<br><br>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
